@@ -1,0 +1,25 @@
+# Data and large files (see data/README.md for how to obtain them)
+data/*
+!data/README.md
+!data/manifest/
+*.tif
+*.tiff
+*.zip
+
+# Model checkpoints (shared via GitHub Release / Drive link)
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Colab / Python
+drive/
+sample_data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+
+# OS
+.DS_Store

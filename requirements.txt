@@ -1,0 +1,10 @@
+# TODO: fill in exact versions used for the saved run (in Colab: !pip freeze)
+# torch==
+# torchvision==
+# numpy==
+# pandas==
+# scikit-learn==
+# geopandas==
+# shapely==
+# rasterio==
+# matplotlib==
