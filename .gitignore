@@ -1,20 +1,21 @@
-# Data and large files (see data/README.md for how to obtain them)
-data/*
-!data/README.md
-!data/manifest/
+# Image crops and generated artefacts (see README "Data")
+benchmark/crops/*
+!benchmark/crops/README.md
+benchmark/features/
+benchmark/runs/
+benchmark/results/
+benchmark/gis/
+NOAA_Overwash_Imagery/
+
+# Checkpoints and large files
+*.pt
+*.pth
+*.npz
 *.tif
 *.tiff
 *.zip
 
-# Model checkpoints (shared via GitHub Release / Drive link)
-checkpoints/
-*.pt
-*.pth
-*.ckpt
-
-# Colab / Python
-drive/
-sample_data/
+# Python / Colab
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
@@ -23,3 +24,4 @@ __pycache__/
 
 # OS
 .DS_Store
+__MACOSX/

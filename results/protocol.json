@@ -1,0 +1,33 @@
+{
+  "held_out_storm": "laura",
+  "reason": "selected by class availability before model outcomes; excludes Laura/Delta coast from training",
+  "models": [
+    "C0",
+    "C1",
+    "F0",
+    "F1"
+  ],
+  "backbone": "ImageNet ResNet50 V2",
+  "epochs": 10,
+  "seed": 1337,
+  "batch_units": 2,
+  "threshold": "maximum validation balanced accuracy; ties closest to 0.5",
+  "loss": "BCE with positive weight n_negative/n_positive from training only",
+  "spatial_split": "shared 5km geographical cells; 1.2km train-validation midpoint buffer",
+  "limitations": [
+    "USGS-derived weak negative labels",
+    "Only 11 negative held-out units",
+    "Original retained geometry not exhaustively reviewed",
+    "Single seed and single held-out coast; not full proposal LOSO"
+  ],
+  "status": "complete",
+  "F2": "Not defined in project code; not invented",
+  "dataset": "Existing corrected weak-label cohort, NOT new shoreline candidates",
+  "backbones": {
+    "C0": "resnet50",
+    "C1": "resnet50",
+    "F0": "dinov2_vits14",
+    "F1": "dinov2_vits14"
+  },
+  "reuse": "C0/C1 completed runs reused unchanged; F0/F1 use same cohort and split"
+}

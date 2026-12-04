@@ -1,0 +1,92 @@
+[
+  {
+    "model": "C0",
+    "storm": "florence",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "C1",
+    "storm": "florence",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "F0",
+    "storm": "florence",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "F1",
+    "storm": "florence",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "C0",
+    "storm": "ian",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "C1",
+    "storm": "ian",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "F0",
+    "storm": "ian",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "F1",
+    "storm": "ian",
+    "tag": "_proposal",
+    "extra": []
+  },
+  {
+    "model": "C1",
+    "storm": "laura",
+    "tag": "_no_difference",
+    "extra": [
+      "--no-difference"
+    ]
+  },
+  {
+    "model": "F0",
+    "storm": "laura",
+    "tag": "_no_difference",
+    "extra": [
+      "--no-difference"
+    ]
+  },
+  {
+    "model": "F1",
+    "storm": "laura",
+    "tag": "_no_difference",
+    "extra": [
+      "--no-difference"
+    ]
+  },
+  {
+    "model": "F1",
+    "storm": "laura",
+    "tag": "_bag2",
+    "extra": [
+      "--max-views",
+      "2"
+    ]
+  },
+  {
+    "model": "F1",
+    "storm": "laura",
+    "tag": "_bag10",
+    "extra": [
+      "--max-views",
+      "10"
+    ]
+  }
+]

@@ -1,10 +1,13 @@
-# TODO: fill in exact versions used for the saved run (in Colab: !pip freeze)
-# torch==
-# torchvision==
-# numpy==
-# pandas==
-# scikit-learn==
-# geopandas==
-# shapely==
-# rasterio==
-# matplotlib==
+# Versions used for the saved runs (see environment_versions.txt).
+# Install a CUDA-enabled PyTorch build for your machine from https://pytorch.org if needed.
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+
+# Needed only for build_units.py, build_bags.py and export_gis.py
+geopandas
+shapely
+rasterio
