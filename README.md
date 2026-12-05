@@ -56,7 +56,7 @@ scripts/run_main_experiments.sh   commands that reproduce the reported runs
 Python 3.10+ is recommended.
 
 ```bash
-git clone https://github.com/<owner>/overwash-benchmark.git
+git clone https://github.com/ucf-cap6614-group4/overwash-benchmark.git
 cd overwash-benchmark
 pip install -r requirements.txt
 ```
