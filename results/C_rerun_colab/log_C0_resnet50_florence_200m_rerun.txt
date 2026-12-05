@@ -1,0 +1,66 @@
+/content/work/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0419 val_loss=0.1452 val_pr_auc=0.9961
+  ep002 train_loss=0.0236 val_loss=0.4340 val_pr_auc=0.9948
+  ep003 train_loss=0.0180 val_loss=0.3966 val_pr_auc=0.9976
+  ep004 train_loss=0.0180 val_loss=0.3147 val_pr_auc=0.9981
+  ep005 train_loss=0.0202 val_loss=0.3225 val_pr_auc=0.9969
+  ep006 train_loss=0.0231 val_loss=0.3816 val_pr_auc=0.9998
+  ep007 train_loss=0.0189 val_loss=0.3444 val_pr_auc=0.9951
+  ep008 train_loss=0.0226 val_loss=0.3112 val_pr_auc=0.9967
+  ep009 train_loss=0.0205 val_loss=0.3132 val_pr_auc=0.9959
+  ep010 train_loss=0.0167 val_loss=0.3868 val_pr_auc=0.9995
+{
+  "run": "C0_resnet50_florence_200m_rerun",
+  "model": "C0",
+  "backbone": "resnet50",
+  "test_storm": "florence",
+  "test_group": "atlantic_nc_fl",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 24032833,
+  "best_epoch": 6,
+  "val_selection_score": 0.9997958806057335,
+  "threshold": 0.5,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1292,
+  "n_val_units": 998,
+  "n_test_units": 1255,
+  "train_storms": [
+    "delta",
+    "ian",
+    "irma",
+    "laura",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 10.29,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 1255,
+  "n_pos": 1146,
+  "precision": 0.9131474103585657,
+  "recall": 1.0,
+  "f1": 0.9546022490628905,
+  "pr_auc": 0.904351359533495,
+  "roc_auc": 0.4295755479770082,
+  "brier": 0.08652783703696601,
+  "ece": 0.08323644870154612,
+  "tp": 1146.0,
+  "fp": 109.0,
+  "fn": 0.0,
+  "tn": 0.0,
+  "lw_precision": 0.8290057442839792,
+  "lw_recall": 1.0,
+  "iou_1d": 0.8290057442839792,
+  "fp_length_km": 42.91955818472123,
+  "fn_length_km": 0.0,
+  "pred_length_km": 251.0,
+  "mapped_overwash_km": 208.0804418152788
+}
+wrote /content/work/Model_Data/benchmark/runs/preds_C0_resnet50_florence_200m_rerun.csv

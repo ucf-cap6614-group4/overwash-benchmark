@@ -1,0 +1,72 @@
+/content/work/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+/content/work/Model_Data/model/train.py:176: RuntimeWarning: overflow encountered in exp
+  va_p = 1 / (1 + np.exp(-va_z))
+/content/work/Model_Data/model/train.py:176: RuntimeWarning: overflow encountered in exp
+  va_p = 1 / (1 + np.exp(-va_z))
+/content/work/Model_Data/model/train.py:176: RuntimeWarning: overflow encountered in exp
+  va_p = 1 / (1 + np.exp(-va_z))
+  ep001 train_loss=0.0395 val_loss=2.0826 val_pr_auc=0.9969
+  ep002 train_loss=0.0275 val_loss=0.0407 val_pr_auc=0.9998
+  ep003 train_loss=0.0227 val_loss=0.2265 val_pr_auc=0.9998
+  ep004 train_loss=0.0216 val_loss=2.2056 val_pr_auc=0.9973
+  ep005 train_loss=0.0209 val_loss=5.0223 val_pr_auc=0.9971
+  ep006 train_loss=0.0211 val_loss=2.3966 val_pr_auc=0.9979
+  ep007 train_loss=0.0155 val_loss=32.5551 val_pr_auc=0.9982
+  ep008 train_loss=0.0166 val_loss=1942.1608 val_pr_auc=0.9992
+  ep009 train_loss=0.0115 val_loss=1.2224 val_pr_auc=0.9989
+  early stop at epoch 9
+{
+  "run": "C1_resnet50_florence_200m_rerun",
+  "model": "C1",
+  "backbone": "resnet50",
+  "test_storm": "florence",
+  "test_group": "atlantic_nc_fl",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 25081409,
+  "best_epoch": 3,
+  "val_selection_score": 0.9998222624401052,
+  "threshold": 0.9500000000000001,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1292,
+  "n_val_units": 998,
+  "n_test_units": 1255,
+  "train_storms": [
+    "delta",
+    "ian",
+    "irma",
+    "laura",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 15.26,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 1255,
+  "n_pos": 1146,
+  "precision": 0.9131474103585657,
+  "recall": 1.0,
+  "f1": 0.9546022490628905,
+  "pr_auc": 0.9323871130144572,
+  "roc_auc": 0.587236018380646,
+  "brier": 0.08660907401559692,
+  "ece": 0.0862649692266193,
+  "tp": 1146.0,
+  "fp": 109.0,
+  "fn": 0.0,
+  "tn": 0.0,
+  "lw_precision": 0.8290057442839792,
+  "lw_recall": 1.0,
+  "iou_1d": 0.8290057442839792,
+  "fp_length_km": 42.91955818472123,
+  "fn_length_km": 0.0,
+  "pred_length_km": 251.0,
+  "mapped_overwash_km": 208.0804418152788
+}
+wrote /content/work/Model_Data/benchmark/runs/preds_C1_resnet50_florence_200m_rerun.csv

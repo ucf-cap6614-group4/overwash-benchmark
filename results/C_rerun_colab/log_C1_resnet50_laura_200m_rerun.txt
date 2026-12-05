@@ -1,0 +1,65 @@
+/content/work/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0690 val_loss=1.1176 val_pr_auc=0.9544
+  ep002 train_loss=0.0609 val_loss=0.8203 val_pr_auc=0.9713
+  ep003 train_loss=0.0594 val_loss=0.5021 val_pr_auc=0.9593
+  ep004 train_loss=0.0600 val_loss=1.0367 val_pr_auc=0.9270
+  ep005 train_loss=0.0586 val_loss=1.2694 val_pr_auc=0.9644
+  ep006 train_loss=0.0572 val_loss=0.4947 val_pr_auc=0.9561
+  ep007 train_loss=0.0590 val_loss=0.5245 val_pr_auc=0.9570
+  ep008 train_loss=0.0599 val_loss=0.6798 val_pr_auc=0.9535
+  early stop at epoch 8
+{
+  "run": "C1_resnet50_laura_200m_rerun",
+  "model": "C1",
+  "backbone": "resnet50",
+  "test_storm": "laura",
+  "test_group": "sw_louisiana",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 25081409,
+  "best_epoch": 2,
+  "val_selection_score": 0.9712601526891181,
+  "threshold": 0.9600000000000001,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1701,
+  "n_val_units": 802,
+  "n_test_units": 785,
+  "train_storms": [
+    "florence",
+    "ian",
+    "irma",
+    "isaias",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 15.22,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 785,
+  "n_pos": 774,
+  "precision": 1.0,
+  "recall": 0.0012919896640826874,
+  "f1": 0.002580645161290323,
+  "pr_auc": 0.9941799272815363,
+  "roc_auc": 0.7013154803852478,
+  "brier": 0.014697034166790704,
+  "ece": 0.030057275899858626,
+  "tp": 1.0,
+  "fp": 0.0,
+  "fn": 773.0,
+  "tn": 11.0,
+  "lw_precision": 1.0,
+  "lw_recall": 0.0013300408543219777,
+  "iou_1d": 0.0013300408543219777,
+  "fp_length_km": 0.0,
+  "fn_length_km": 150.17132081326562,
+  "pred_length_km": 0.2,
+  "mapped_overwash_km": 150.37132081326564
+}
+wrote /content/work/Model_Data/benchmark/runs/preds_C1_resnet50_laura_200m_rerun.csv

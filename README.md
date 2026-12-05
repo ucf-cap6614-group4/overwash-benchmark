@@ -15,7 +15,7 @@ post-storm NOAA aerial image crops, and compare four models with whole hurricane
 | **F0** | pre + post, `[post, pre, post − pre]` | DINOv2 ViT-S/14 (frozen) | mean |
 | **F1** | pre + post | DINOv2 ViT-S/14 (frozen) | gated attention over post views (each post view paired with the pre mean) |
 
-Report: TODO (link to the final PDF)
+Report: [report/final_report.pdf](report/final_report.pdf)
 
 ---
 
@@ -35,12 +35,15 @@ model/                   all source code (see "Pipeline" below)
   selftest.py            end-to-end check on synthetic data
 notebooks/
   C0_C1_rerun_colab.ipynb   Google Colab rerun of C0/C1 on Florence, Ian, Laura
+  F0_F1_rerun_colab.ipynb   Google Colab rerun of F0/F1, plus threshold and calibration plots
 benchmark/
   units/units_200m.csv      one row per unit (storm, r_i, label, block, coordinates)
   units/units_200m.gpkg     same units as GIS geometry
   units/bags_200m.csv       one row per image crop (unit, PRE/POST role, source, crop_path)
   crops/                    NOT included (13,288 .npy crops, 2.0 GB) - see "Data"
-results/                    saved splits, per-unit predictions, metrics, and figures
+results/                    saved run: splits, per-unit predictions, metrics, and figures
+  C_rerun_colab/            C0/C1 Colab rerun (results, predictions, logs, C_results.csv)
+  F_rerun/                  F0/F1 rerun (results, predictions, log, summary CSVs, plots)
 analysis_manifest.csv       fold and split membership of every crop
 environment_versions.txt    package versions used for the saved runs
 scripts/run_main_experiments.sh   commands that reproduce the reported runs
@@ -89,7 +92,9 @@ to verify every number in the report without retraining.
 **What is not included.** The 13,288 image crops (`benchmark/crops/*.npy`, 2.0 GB) are too
 large for GitHub. To retrain:
 
-1. Get the crops: TODO (link to the shared Google Drive zip of `benchmark/crops/`).
+1. Get the crops: they are not included because of their size (1.1 GB zipped). They
+   are produced by `model/build_bags.py` from the public NOAA and pre-storm imagery
+   listed in `benchmark/units/bags_200m.csv`, and the team can share the zip on request.
 2. Unzip so the files sit at `benchmark/crops/000000.npy` ... (paths must match the
    `crop_path` column of `benchmark/units/bags_200m.csv`).
 3. Leave the environment variable `OVERWASH_BENCH` unset.
@@ -97,9 +102,9 @@ large for GitHub. To retrain:
 **Rebuilding the units and crops from scratch** (`build_units.py`, `build_bags.py`)
 additionally needs the raw USGS vectors, the downloaded NOAA corridor imagery, and
 `storm_dates.json` under the paths in `model/config.py` (`NOAA_Overwash_Imagery/...`).
-These raw downloads (about 112 GB) are not part of this repository. TODO: describe the
-download steps, or state that the provided `benchmark/units/` tables are the
-reference dataset.
+These raw downloads (about 112 GB) are not part of this repository. The provided
+`benchmark/units/` tables are the reference dataset for all reported results; retraining
+needs only those tables and the crops above.
 
 **Dataset summary** (from `benchmark/units/bags_200m.csv`)
 
@@ -166,7 +171,15 @@ Always pass `--backbone resnet50` for C0/C1; the script's default is ResNet-18.
 Zip this repository together with `benchmark/crops/`, upload the zip to Google Drive, set
 `ZIP_PATH` in step 2, and choose Runtime -> Run all. It checks that all 13,288 crops are
 present and that the configuration hash is `92c1ff3af2d3`, then writes results to Drive
-after each run.
+after each run. Its outputs are in `results/C_rerun_colab/`.
+
+`notebooks/F0_F1_rerun_colab.ipynb` reruns F0 and F1 on all three storms (Colab, NVIDIA
+A100, torch 2.14). It expects the data folder at `/content/drive/MyDrive/CAP6614/Model_Data`
+(edit the paths in the first cells if yours differs), and it raises the frozen-feature
+caching batch in `model/train.py` from 8 to 128 to save time; this affects only speed.
+After training it summarizes the six runs and plots balanced accuracy against the
+decision threshold and reliability diagrams for each storm. Its outputs are in
+`results/F_rerun/`.
 
 **Outputs** of each run (in `benchmark/runs/`):
 
@@ -228,11 +241,23 @@ in `results/cross_storm_ablations.csv`. Balanced accuracy on the held-out storms
 On Florence every model predicts every unit positive. No model reliably separates overwash
 from non-overwash units on unseen storms, and **rerunning the same code with the same seed
 on different hardware changes results by more than the differences between models**
-(for example, C0 on Ian: 0.489 saved, 0.619 local rerun, 0.170 Colab rerun). Treat
+(for example, C0 on Ian: 0.489 in the saved run, 0.170 in the Colab rerun). Treat
 single-run differences between models as inconclusive.
 
-TODO: if the report uses the F-model rerun numbers (F0 Laura 0.596), add that rerun's
-result files here or explain the difference from the saved F0 Laura run (0.531).
+**Reruns.** The same code and splits were rerun to measure reproducibility; the report
+compares these runs directly.
+
+| Held-out storm | C0 / C1 saved | C0 / C1 Colab rerun | F0 / F1 saved | F0 / F1 rerun |
+|---|---:|---:|---:|---:|
+| Florence | 0.500 / 0.500 | 0.500 / 0.500 | 0.500 / 0.500 | 0.500 / 0.500 |
+| Ian | 0.489 / 0.511 | 0.170 / 0.504 | 0.630 / 0.582 | 0.630 / 0.582 |
+| Laura | 0.594 / 0.456 | 0.599 / 0.501 | 0.531 / 0.538 | 0.596 / 0.539 |
+
+Sources: `results/all_run_metrics.csv` (saved), `results/C_rerun_colab/C_results.csv`,
+and `results/F_rerun/F_results.csv`. `results/F_rerun/threshold_*.png` show that, on Laura, some thresholds
+would have reached about 0.72 balanced accuracy, compared with 0.54-0.60 at the
+threshold chosen on validation. This was checked after the fact on the test storm and was
+not used to select any model.
 
 ---
 

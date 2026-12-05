@@ -1,0 +1,438 @@
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/content/drive/MyDrive/CAP6614/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0293 val_loss=0.0270 val_pr_auc=0.9995
+  ep002 train_loss=0.0034 val_loss=0.0197 val_pr_auc=0.9997
+  ep003 train_loss=0.0005 val_loss=0.0171 val_pr_auc=0.9997
+  ep004 train_loss=0.0005 val_loss=0.0230 val_pr_auc=0.9995
+  ep005 train_loss=0.0000 val_loss=0.0238 val_pr_auc=0.9995
+  ep006 train_loss=0.0002 val_loss=0.0253 val_pr_auc=0.9996
+  ep007 train_loss=0.0001 val_loss=0.0264 val_pr_auc=0.9996
+  ep008 train_loss=0.0000 val_loss=0.0281 val_pr_auc=0.9996
+  ep009 train_loss=0.0001 val_loss=0.0304 val_pr_auc=0.9994
+  early stop at epoch 9
+{
+  "run": "F0_dinov2_vits14_florence_200m_rerun",
+  "model": "F0",
+  "backbone": "dinov2_vits14",
+  "test_storm": "florence",
+  "test_group": "atlantic_nc_fl",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 295425,
+  "best_epoch": 3,
+  "val_selection_score": 0.9996904457635686,
+  "threshold": 0.5,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1292,
+  "n_val_units": 998,
+  "n_test_units": 1255,
+  "train_storms": [
+    "delta",
+    "ian",
+    "irma",
+    "laura",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 0.78,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 1255,
+  "n_pos": 1146,
+  "precision": 0.9131474103585657,
+  "recall": 1.0,
+  "f1": 0.9546022490628905,
+  "pr_auc": 0.9380635225791334,
+  "roc_auc": 0.6017820260339114,
+  "brier": 0.08600992982189166,
+  "ece": 0.08387012132376381,
+  "tp": 1146.0,
+  "fp": 109.0,
+  "fn": 0.0,
+  "tn": 0.0,
+  "lw_precision": 0.8290057442839792,
+  "lw_recall": 1.0,
+  "iou_1d": 0.8290057442839792,
+  "fp_length_km": 42.91955818472123,
+  "fn_length_km": 0.0,
+  "pred_length_km": 251.0,
+  "mapped_overwash_km": 208.0804418152788
+}
+wrote /content/drive/MyDrive/CAP6614/Model_Data/benchmark/runs/preds_F0_dinov2_vits14_florence_200m_rerun.csv
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/content/drive/MyDrive/CAP6614/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0330 val_loss=0.0660 val_pr_auc=0.9993
+  ep002 train_loss=0.0045 val_loss=0.0191 val_pr_auc=0.9995
+  ep003 train_loss=0.0003 val_loss=0.0211 val_pr_auc=0.9995
+  ep004 train_loss=0.0009 val_loss=0.0260 val_pr_auc=0.9995
+  ep005 train_loss=0.0003 val_loss=0.0282 val_pr_auc=0.9995
+  ep006 train_loss=0.0003 val_loss=0.0300 val_pr_auc=0.9995
+  ep007 train_loss=0.0000 val_loss=0.0306 val_pr_auc=0.9995
+  ep008 train_loss=0.0000 val_loss=0.0312 val_pr_auc=0.9994
+  ep009 train_loss=0.0001 val_loss=0.0335 val_pr_auc=0.9995
+  early stop at epoch 9
+{
+  "run": "F1_dinov2_vits14_florence_200m_rerun",
+  "model": "F1",
+  "backbone": "dinov2_vits14",
+  "test_storm": "florence",
+  "test_group": "atlantic_nc_fl",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 590722,
+  "best_epoch": 3,
+  "val_selection_score": 0.9995213506547568,
+  "threshold": 0.5,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1292,
+  "n_val_units": 998,
+  "n_test_units": 1255,
+  "train_storms": [
+    "delta",
+    "ian",
+    "irma",
+    "laura",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 1.0,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 1255,
+  "n_pos": 1146,
+  "precision": 0.9131474103585657,
+  "recall": 1.0,
+  "f1": 0.9546022490628905,
+  "pr_auc": 0.9331915132944936,
+  "roc_auc": 0.5917831468050019,
+  "brier": 0.0862397737089391,
+  "ece": 0.08419637645383482,
+  "tp": 1146.0,
+  "fp": 109.0,
+  "fn": 0.0,
+  "tn": 0.0,
+  "lw_precision": 0.8290057442839792,
+  "lw_recall": 1.0,
+  "iou_1d": 0.8290057442839792,
+  "fp_length_km": 42.91955818472123,
+  "fn_length_km": 0.0,
+  "pred_length_km": 251.0,
+  "mapped_overwash_km": 208.0804418152788
+}
+wrote /content/drive/MyDrive/CAP6614/Model_Data/benchmark/runs/preds_F1_dinov2_vits14_florence_200m_rerun.csv
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/content/drive/MyDrive/CAP6614/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0641 val_loss=0.1141 val_pr_auc=0.9971
+  ep002 train_loss=0.0374 val_loss=0.1073 val_pr_auc=0.9968
+  ep003 train_loss=0.0309 val_loss=0.1424 val_pr_auc=0.9973
+  ep004 train_loss=0.0194 val_loss=0.2527 val_pr_auc=0.9961
+  ep005 train_loss=0.0189 val_loss=0.2058 val_pr_auc=0.9967
+  ep006 train_loss=0.0172 val_loss=0.2181 val_pr_auc=0.9961
+  ep007 train_loss=0.0166 val_loss=0.1210 val_pr_auc=0.9971
+  ep008 train_loss=0.0116 val_loss=0.3750 val_pr_auc=0.9966
+  ep009 train_loss=0.0097 val_loss=0.2090 val_pr_auc=0.9962
+  early stop at epoch 9
+{
+  "run": "F0_dinov2_vits14_ian_200m_rerun",
+  "model": "F0",
+  "backbone": "dinov2_vits14",
+  "test_storm": "ian",
+  "test_group": "sw_florida",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 295425,
+  "best_epoch": 3,
+  "val_selection_score": 0.9973274311522733,
+  "threshold": 0.98,
+  "calibration": "platt_on_validation",
+  "n_train_units": 2041,
+  "n_val_units": 1249,
+  "n_test_units": 99,
+  "train_storms": [
+    "delta",
+    "florence",
+    "isaias",
+    "laura",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 1.05,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 99,
+  "n_pos": 94,
+  "precision": 0.96875,
+  "recall": 0.6595744680851063,
+  "f1": 0.7848101265822784,
+  "pr_auc": 0.9572152789336558,
+  "roc_auc": 0.5191489361702127,
+  "brier": 0.050282777452871866,
+  "ece": 0.03860031444946645,
+  "tp": 62.0,
+  "fp": 2.0,
+  "fn": 32.0,
+  "tn": 3.0,
+  "lw_precision": 0.9309484908365476,
+  "lw_recall": 0.6684752878678742,
+  "iou_1d": 0.6368960645233509,
+  "fp_length_km": 0.883859317292189,
+  "fn_length_km": 5.909710024077123,
+  "pred_length_km": 12.8,
+  "mapped_overwash_km": 17.825850706784934
+}
+wrote /content/drive/MyDrive/CAP6614/Model_Data/benchmark/runs/preds_F0_dinov2_vits14_ian_200m_rerun.csv
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/content/drive/MyDrive/CAP6614/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0688 val_loss=0.3082 val_pr_auc=0.9958
+  ep002 train_loss=0.0377 val_loss=0.2211 val_pr_auc=0.9960
+  ep003 train_loss=0.0221 val_loss=0.1258 val_pr_auc=0.9968
+  ep004 train_loss=0.0230 val_loss=0.2990 val_pr_auc=0.9957
+  ep005 train_loss=0.0192 val_loss=0.3143 val_pr_auc=0.9960
+  ep006 train_loss=0.0173 val_loss=0.1101 val_pr_auc=0.9969
+  ep007 train_loss=0.0129 val_loss=0.1349 val_pr_auc=0.9967
+  ep008 train_loss=0.0135 val_loss=0.1432 val_pr_auc=0.9963
+  ep009 train_loss=0.0104 val_loss=0.1847 val_pr_auc=0.9953
+  ep010 train_loss=0.0115 val_loss=0.1632 val_pr_auc=0.9949
+{
+  "run": "F1_dinov2_vits14_ian_200m_rerun",
+  "model": "F1",
+  "backbone": "dinov2_vits14",
+  "test_storm": "ian",
+  "test_group": "sw_florida",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 590722,
+  "best_epoch": 6,
+  "val_selection_score": 0.9969107541724683,
+  "threshold": 0.99,
+  "calibration": "platt_on_validation",
+  "n_train_units": 2041,
+  "n_val_units": 1249,
+  "n_test_units": 99,
+  "train_storms": [
+    "delta",
+    "florence",
+    "isaias",
+    "laura",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 1.55,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 99,
+  "n_pos": 94,
+  "precision": 0.9636363636363636,
+  "recall": 0.5638297872340425,
+  "f1": 0.7114093959731544,
+  "pr_auc": 0.9482505818451856,
+  "roc_auc": 0.47021276595744677,
+  "brier": 0.05038324742303658,
+  "ece": 0.03812077614334054,
+  "tp": 53.0,
+  "fp": 2.0,
+  "fn": 41.0,
+  "tn": 3.0,
+  "lw_precision": 0.9078101083594635,
+  "lw_recall": 0.5601926862403952,
+  "iou_1d": 0.5300394507154957,
+  "fp_length_km": 1.0140888080459014,
+  "fn_length_km": 7.839939514830836,
+  "pred_length_km": 11.0,
+  "mapped_overwash_km": 17.825850706784934
+}
+wrote /content/drive/MyDrive/CAP6614/Model_Data/benchmark/runs/preds_F1_dinov2_vits14_ian_200m_rerun.csv
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/content/drive/MyDrive/CAP6614/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0696 val_loss=0.1489 val_pr_auc=0.9903
+  ep002 train_loss=0.0404 val_loss=0.2300 val_pr_auc=0.9892
+  ep003 train_loss=0.0272 val_loss=0.1990 val_pr_auc=0.9913
+  ep004 train_loss=0.0250 val_loss=0.1986 val_pr_auc=0.9913
+  ep005 train_loss=0.0255 val_loss=0.1992 val_pr_auc=0.9907
+  ep006 train_loss=0.0172 val_loss=0.3058 val_pr_auc=0.9909
+  ep007 train_loss=0.0216 val_loss=0.2933 val_pr_auc=0.9907
+  ep008 train_loss=0.0142 val_loss=0.2586 val_pr_auc=0.9903
+  ep009 train_loss=0.0171 val_loss=0.5103 val_pr_auc=0.9899
+  ep010 train_loss=0.0114 val_loss=0.8999 val_pr_auc=0.9889
+  early stop at epoch 10
+{
+  "run": "F0_dinov2_vits14_laura_200m_rerun",
+  "model": "F0",
+  "backbone": "dinov2_vits14",
+  "test_storm": "laura",
+  "test_group": "sw_louisiana",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 295425,
+  "best_epoch": 4,
+  "val_selection_score": 0.9912802167670236,
+  "threshold": 0.9500000000000001,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1701,
+  "n_val_units": 802,
+  "n_test_units": 785,
+  "train_storms": [
+    "florence",
+    "ian",
+    "irma",
+    "isaias",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 0.95,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 785,
+  "n_pos": 774,
+  "precision": 0.9917355371900827,
+  "recall": 0.46511627906976744,
+  "f1": 0.633245382585752,
+  "pr_auc": 0.9854875871621501,
+  "roc_auc": 0.6523373267559314,
+  "brier": 0.018222784465677593,
+  "ece": 0.05828528293130915,
+  "tp": 360.0,
+  "fp": 3.0,
+  "fn": 414.0,
+  "tn": 8.0,
+  "lw_precision": 0.9688936085833271,
+  "lw_recall": 0.4677865140953398,
+  "iou_1d": 0.4608650964328923,
+  "fp_length_km": 2.2583240168504535,
+  "fn_length_km": 80.0296448301161,
+  "pred_length_km": 72.6,
+  "mapped_overwash_km": 150.37132081326564
+}
+wrote /content/drive/MyDrive/CAP6614/Model_Data/benchmark/runs/preds_F0_dinov2_vits14_laura_200m_rerun.csv
+Using cache found in /root/.cache/torch/hub/facebookresearch_dinov2_main
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/swiglu_ffn.py:51: UserWarning: xFormers is not available (SwiGLU)
+  warnings.warn("xFormers is not available (SwiGLU)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/attention.py:33: UserWarning: xFormers is not available (Attention)
+  warnings.warn("xFormers is not available (Attention)")
+/root/.cache/torch/hub/facebookresearch_dinov2_main/dinov2/layers/block.py:40: UserWarning: xFormers is not available (Block)
+  warnings.warn("xFormers is not available (Block)")
+/content/drive/MyDrive/CAP6614/Model_Data/model/train.py:94: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  total += float(loss) * len(batch)
+  ep001 train_loss=0.0664 val_loss=0.1520 val_pr_auc=0.9903
+  ep002 train_loss=0.0319 val_loss=0.2482 val_pr_auc=0.9913
+  ep003 train_loss=0.0349 val_loss=0.1867 val_pr_auc=0.9900
+  ep004 train_loss=0.0219 val_loss=0.3654 val_pr_auc=0.9907
+  ep005 train_loss=0.0228 val_loss=0.2277 val_pr_auc=0.9911
+  ep006 train_loss=0.0209 val_loss=0.2922 val_pr_auc=0.9911
+  ep007 train_loss=0.0170 val_loss=0.2523 val_pr_auc=0.9903
+  ep008 train_loss=0.0156 val_loss=0.3022 val_pr_auc=0.9903
+  early stop at epoch 8
+{
+  "run": "F1_dinov2_vits14_laura_200m_rerun",
+  "model": "F1",
+  "backbone": "dinov2_vits14",
+  "test_storm": "laura",
+  "test_group": "sw_louisiana",
+  "group_holdout": true,
+  "unit_length_m": 200.0,
+  "use_difference": true,
+  "max_views": 6,
+  "seed": 1337,
+  "device": "cuda",
+  "trainable_parameters": 590722,
+  "best_epoch": 2,
+  "val_selection_score": 0.9913053066478854,
+  "threshold": 0.9600000000000001,
+  "calibration": "platt_on_validation",
+  "n_train_units": 1701,
+  "n_val_units": 802,
+  "n_test_units": 785,
+  "train_storms": [
+    "florence",
+    "ian",
+    "irma",
+    "isaias",
+    "michael",
+    "sally",
+    "zeta"
+  ],
+  "minutes": 1.0,
+  "freeze_hash": "92c1ff3af2d3",
+  "n_units": 785,
+  "n_pos": 774,
+  "precision": 0.9890909090909091,
+  "recall": 0.35142118863049093,
+  "f1": 0.5185891325071497,
+  "pr_auc": 0.9891352809618168,
+  "roc_auc": 0.6980267794221282,
+  "brier": 0.01789592433781533,
+  "ece": 0.05776938388095215,
+  "tp": 272.0,
+  "fp": 3.0,
+  "fn": 502.0,
+  "tn": 8.0,
+  "lw_precision": 0.9685377907159379,
+  "lw_recall": 0.3542535784169104,
+  "iou_1d": 0.3502233286450006,
+  "fp_length_km": 1.7304215106234142,
+  "fn_length_km": 97.10174232388904,
+  "pred_length_km": 55.0,
+  "mapped_overwash_km": 150.37132081326564
+}
+wrote /content/drive/MyDrive/CAP6614/Model_Data/benchmark/runs/preds_F1_dinov2_vits14_laura_200m_rerun.csv
